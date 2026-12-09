@@ -16,13 +16,13 @@ skill before installing it, expect to adapt it, and see
   Matt Pocock's skill of the same name; see
   [CREDITS](skills/grilling/CREDITS).
 - [lead-workflow](skills/lead-workflow/SKILL.md): Default lead workflow
-  for non-trivial design, architecture, or implementation tasks. The lead
-  commits its own design, debates unanchored cross-lab partners in
-  parallel (skipping debate when the approach is straightforward), settles
-  and implements the work directly, and finishes with `review-loop`—pushing
+  for design, architecture, or implementation tasks. The lead commits its
+  own design, debates unanchored cross-lab partners in parallel on design
+  choices, and settles the design; when implementing, it carries out the
+  work directly and follows `review-loop` when its criteria apply—pushing
   back on disproportionate proposals or findings instead of deferring to
-  them. Loads automatically for leads; skip trivial edits, quick lookups,
-  and Q&A.
+  them. Loads automatically for leads; skip purely factual lookups and
+  mechanical edits with no design choice.
 - [review-loop](skills/review-loop/SKILL.md): Independent review from a
   fresh-context reviewer before completing substantive code or
   configuration changes or opening a PR, fixing and re-reviewing until no
@@ -31,9 +31,10 @@ skill before installing it, expect to adapt it, and see
   of a user-specified target, including security triage and reproducible
   issue bundles. Loads only when explicitly requested.
 
-`lead-workflow` and `review-loop` compose (`lead-workflow` ends with an
-independent review). `super-review` is a separate, much heavier explicit
-path. `grilling` stands alone.
+`lead-workflow` and `review-loop` compose (implementation under
+`lead-workflow` ends with an independent review when `review-loop`'s
+criteria apply). `super-review` is a separate, much heavier explicit path.
+`grilling` stands alone.
 
 ## My setup
 
