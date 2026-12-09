@@ -1,6 +1,6 @@
 ---
 name: review-loop
-description: "Automatically get independent GPT Sol review before completing substantive code or configuration changes or opening a PR. Also use when explicitly requested. Ordinarily skip trivial edits. Re-read after context compaction. Delegated reviewers must not start another review loop."
+description: "Automatically get independent GPT Sol review before completing changes or opening a PR, or when explicitly requested. Re-read after context compaction. Delegated reviewers must not start another review loop."
 ---
 
 # Review Loop

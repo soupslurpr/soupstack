@@ -24,9 +24,9 @@ skill before installing it, expect to adapt it, and see
   them. Loads automatically for leads; skip purely factual lookups and
   mechanical edits with no design choice.
 - [review-loop](skills/review-loop/SKILL.md): Independent review from a
-  fresh-context reviewer before completing substantive code or
-  configuration changes or opening a PR, fixing and re-reviewing until no
-  worthwhile objections remain. Loads automatically; skip trivial edits.
+  fresh-context reviewer before completing changes or opening a PR, fixing
+  and re-reviewing until no worthwhile objections remain. Loads
+  automatically; also runs when explicitly requested.
 - [super-review](skills/super-review/SKILL.md): Extensive, phased review
   of a user-specified target, including security triage and reproducible
   issue bundles. Loads only when explicitly requested.
@@ -73,7 +73,7 @@ the latest available version.
 - **Reviewer (`review-loop`):** GPT Sol (`max`). OpenAI models are strong
   at digging deep and finding issues, and GPT Sol in particular is strong
   yet relatively cheap—which matters for a skill that runs on every
-  substantive change.
+  change.
 
 ## License
 
