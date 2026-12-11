@@ -70,10 +70,10 @@ the latest available version.
   Developing approaches independently across labs before debating brings
   genuinely different perspectives without anchoring on whoever proposed
   first.
-- **Reviewer (`review-loop`):** GPT Sol (`max`). OpenAI models are strong
-  at digging deep and finding issues, and GPT Sol in particular is strong
-  yet relatively cheap—which matters for a skill that runs on every
-  change.
+- **Reviewer (`review-loop`):** GPT Astra (`xhigh`). OpenAI models are
+  strong at digging deep and finding issues, and GPT Astra at `xhigh`
+  gives strong review depth and fast turnaround while staying practical
+  to run on every change within my included Codex usage limits.
 
 ## License
 
