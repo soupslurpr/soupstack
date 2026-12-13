@@ -19,9 +19,9 @@ skill before installing it, expect to adapt it, and see
   for design, architecture, or implementation tasks. The lead commits its
   own design, debates unanchored cross-lab partners in parallel on design
   choices, and settles the design; when implementing, it carries out the
-  work directly and follows `review-loop` when its criteria apply—pushing
-  back on disproportionate proposals or findings instead of deferring to
-  them. Loads automatically for leads; skip purely factual lookups and
+  work directly and follows `review-loop`—pushing back on
+  disproportionate proposals or findings instead of deferring to them.
+  Loads automatically for leads; skip purely factual lookups and
   mechanical edits with no design choice.
 - [review-loop](skills/review-loop/SKILL.md): Independent review from a
   fresh-context reviewer before completing changes or opening a PR, fixing
@@ -32,9 +32,8 @@ skill before installing it, expect to adapt it, and see
   issue bundles. Loads only when explicitly requested.
 
 `lead-workflow` and `review-loop` compose (implementation under
-`lead-workflow` ends with an independent review when `review-loop`'s
-criteria apply). `super-review` is a separate, much heavier explicit path.
-`grilling` stands alone.
+`lead-workflow` ends with an independent review). `super-review` is a
+separate, much heavier explicit path. `grilling` stands alone.
 
 ## My setup
 

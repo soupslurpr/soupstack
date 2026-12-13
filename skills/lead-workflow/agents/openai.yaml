@@ -1,6 +1,6 @@
 interface:
   display_name: "Lead Workflow"
   short_description: "Lead workflow with multi-model debate and independent review"
-  default_prompt: "Use $lead-workflow to lead this work, owning the approach and final decisions, debating design choices with cross-lab partners, and when implementing, carrying out and verifying the work yourself and following review-loop when its criteria apply."
+  default_prompt: "Use $lead-workflow to lead this work, owning the approach and final decisions, debating design choices with cross-lab partners, and when implementing, carrying out and verifying the work yourself and following review-loop."
 policy:
   allow_implicit_invocation: true
