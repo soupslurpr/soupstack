@@ -17,4 +17,4 @@ Repeat when fixes need review or worthwhile objections remain. Keep the source s
 
 If the reviewer cannot run, leave the change unreviewed and report the gap rather than substituting another model. Follow the environment's delegation instructions and the task's existing authorization.
 
-In the final response, briefly state the reviewer, effort, rounds, significant outcomes, and any rejected findings or review/validation gaps. Claim reviewer approval only for the exact version actually approved.
+In the final response, briefly state the reviewer, effort, rounds, significant outcomes, and any rejected findings or review/validation gaps (including results not yet checked in real use). Claim reviewer approval only for the exact version actually approved.
