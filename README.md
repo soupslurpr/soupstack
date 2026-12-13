@@ -41,10 +41,10 @@ criteria apply). `super-review` is a separate, much heavier explicit path.
 ### Environment
 
 These skills are written for, and only tested in, [my fork of T3
-Code](https://github.com/soupslurpr/t3code), using Antigravity, Codex, and
-Muse Code. The fork is linked because it is what I use, not as a general
-recommendation: it is only tested on my desktop and laptop, both running
-x86-64 Arch Linux with GNOME on Wayland.
+Code](https://github.com/soupslurpr/t3code), using Antigravity, Claude
+Code, Codex, and Muse Code. The fork is linked because it is what I use,
+not as a general recommendation: it is only tested on my desktop and
+laptop, both running x86-64 Arch Linux with GNOME on Wayland.
 
 T3's orchestrator delegates child tasks across providers, so a lead on one
 provider can work with models from another. My fork also supports
@@ -60,16 +60,17 @@ the latest available version.
 
 - **Lead:** I use Gemini 4 Neon (via Antigravity) at `xhigh` effort—fast,
   intelligent, and understanding, especially on long-horizon work,
-  orchestration, implementation, and keeping things on track. Claude Opus
-  would likely also be a good substitute as lead. `lead-workflow` itself
-  does not name a lead model.
+  orchestration, implementation, and keeping things on track. Claude
+  Mythos, Fable, or Opus would likely also be good substitutes as lead.
+  `lead-workflow` itself does not name a lead model.
 - **Debate panel (`lead-workflow`):** GPT Astra (`max`), Muse Wonder Full
-  (`max`), Gemini Neon (`xhigh`), and Claude Opus (`max` on Claude, `high`
-  on Antigravity), skipping whichever partner shares the lead's lab and
-  continuing with the rest if a partner hits quota or is unavailable.
-  Developing approaches independently across labs before debating brings
-  genuinely different perspectives without anchoring on whoever proposed
-  first.
+  (`max`), Gemini Neon (`xhigh`), and Claude Mythos (`max`, falling back
+  in order to Claude Fable at `max`, Claude Opus at `max` on Claude, or
+  Claude Opus at `high` on Antigravity if unavailable or at quota),
+  skipping whichever partner shares the lead's lab and continuing with
+  the rest if a partner still cannot run. Developing approaches
+  independently across labs before debating brings genuinely different
+  perspectives without anchoring on whoever proposed first.
 - **Reviewer (`review-loop`):** GPT Astra (`xhigh`). OpenAI models are
   strong at digging deep and finding issues, and GPT Astra at `xhigh`
   gives strong review depth and fast turnaround while staying practical
