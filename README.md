@@ -15,24 +15,22 @@ skill before installing it, expect to adapt it, and see
   committing to it. Invoked when the user asks to be grilled. Adapted from
   Matt Pocock's skill of the same name; see
   [CREDITS](skills/grilling/CREDITS).
-- [lead-workflow](skills/lead-workflow/SKILL.md): Default lead workflow
-  for design, architecture, or implementation tasks. The lead commits its
-  own design, debates unanchored cross-lab partners in parallel on design
-  choices, and settles the design; when implementing, it carries out the
-  work directly and follows `review-loop`—pushing back on
-  disproportionate proposals or findings instead of deferring to them.
-  Loads automatically for leads; skip purely factual lookups and
-  mechanical edits with no design choice.
-- [review-loop](skills/review-loop/SKILL.md): Independent review from a
-  fresh-context reviewer before completing changes or opening a PR, fixing
-  and re-reviewing until no worthwhile objections remain. Loads
-  automatically; also runs when explicitly requested.
+- [review-loop](skills/review-loop/SKILL.md): Fresh independent review
+  before completing changes or opening a PR, or when explicitly requested.
+  Implementers address findings against the user's goals and actual
+  requirements. Further rounds depend on unresolved consequential
+  objections or material risk from subsequent changes.
 - [super-review](skills/super-review/SKILL.md): Extensive, phased review
   of a user-specified target, including security triage and reproducible
   issue bundles. Loads only when explicitly requested.
+- [super-twins](skills/super-twins/SKILL.md): Always-on main-thread twin
+  co-lead skill (subagents load it only when invited as a twin). Gemini
+  Neon and GPT Astra form independent views first, decide together, and
+  communicate closely throughout the work. Additional cross-lab advisors
+  are available on demand.
 
-`lead-workflow` and `review-loop` compose (implementation under
-`lead-workflow` ends with an independent review). `super-review` is a
+`super-twins` and `review-loop` compose (implementation under
+`super-twins` ends with an independent review). `super-review` is a
 separate, much heavier explicit path. `grilling` stands alone.
 
 ## My setup
@@ -57,19 +55,18 @@ limited if a provider refusal stops a review.
 Unless a skill or the user specifies a version, named model families mean
 the latest available version.
 
-- **Lead:** I use Gemini 4 Neon (via Antigravity) at `xhigh` effort—fast,
-  intelligent, and understanding, especially on long-horizon work,
-  orchestration, implementation, and keeping things on track. Claude
-  Mythos, Fable, or Opus would likely also be good substitutes as lead.
-  `lead-workflow` itself does not name a lead model.
-- **Debate panel (`lead-workflow`):** GPT Astra (`max`), Muse Wonder Full
-  (`max`), Gemini Neon (`xhigh`), and Claude Mythos (`max`, falling back
-  in order to Claude Fable at `max`, Claude Opus at `max` on Claude, or
-  Claude Opus at `high` on Antigravity if unavailable or at quota),
-  skipping whichever partner shares the lead's lab and continuing with
-  the rest if a partner still cannot run. Developing approaches
-  independently across labs before debating brings genuinely different
-  perspectives without anchoring on whoever proposed first.
+- **Co-leads (`super-twins`):** Gemini Neon (`xhigh`, typically the main
+  thread via Antigravity) and GPT Astra (`max`, via Codex) operate as
+  equal twin co-leads by default. They investigate independently before
+  comparing their conclusions, then stay in frequent contact through
+  delivery, including when review uncovers consequential or recurring
+  problems.
+- **Additional perspectives (`super-twins`, on demand):** Muse Wonder
+  Full (`max`, fairly fast for a third opinion) and Claude Mythos (`max`,
+  slower but thorough, falling back in order to Claude Fable at `max`,
+  Claude Opus at `max` on Claude, or Claude Opus at `high` on Antigravity
+  if unavailable or at quota) are consulted when asked or when another
+  independent perspective is likely to materially improve the outcome.
 - **Reviewer (`review-loop`):** GPT Astra (`xhigh`). OpenAI models are
   strong at digging deep and finding issues, and GPT Astra at `xhigh`
   gives strong review depth and fast turnaround while staying practical
