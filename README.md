@@ -23,14 +23,14 @@ skill before installing it, expect to adapt it, and see
 - [super-review](skills/super-review/SKILL.md): Extensive, phased review
   of a user-specified target, including security triage and reproducible
   issue bundles. Loads only when explicitly requested.
-- [super-twins](skills/super-twins/SKILL.md): Always-on main-thread twin
-  co-lead skill (subagents load it only when invited as a twin). Gemini
-  Neon and GPT Astra form independent views first, decide together, and
-  communicate closely throughout the work. Additional cross-lab advisors
-  are available on demand.
+- [super-siblings](skills/super-siblings/SKILL.md): Always-on main-thread
+  sibling co-lead skill (subagents load it only when invited as a
+  sibling). Gemini Neon, GPT Astra, Muse Wonder Full, and Claude Mythos
+  form independent views first, decide together, and communicate closely
+  throughout the work.
 
-`super-twins` and `review-loop` compose (implementation under
-`super-twins` ends with an independent review). `super-review` is a
+`super-siblings` and `review-loop` compose (implementation under
+`super-siblings` ends with an independent review). `super-review` is a
 separate, much heavier explicit path. `grilling` stands alone.
 
 ## My setup
@@ -55,18 +55,16 @@ limited if a provider refusal stops a review.
 Unless a skill or the user specifies a version, named model families mean
 the latest available version.
 
-- **Co-leads (`super-twins`):** Gemini Neon (`xhigh`, typically the main
-  thread via Antigravity) and GPT Astra (`max`, via Codex) operate as
-  equal twin co-leads by default. They investigate independently before
-  comparing their conclusions, then stay in frequent contact through
-  delivery, including when review uncovers consequential or recurring
-  problems.
-- **Additional perspectives (`super-twins`, on demand):** Muse Wonder
-  Full (`max`, fairly fast for a third opinion) and Claude Mythos (`max`,
-  slower but thorough, falling back in order to Claude Fable at `max`,
-  Claude Opus at `max` on Claude, or Claude Opus at `high` on Antigravity
-  if unavailable or at quota) are consulted when asked or when another
-  independent perspective is likely to materially improve the outcome.
+- **Co-leads (`super-siblings`):** Gemini Neon (`xhigh`, typically the
+  main thread via Antigravity), GPT Astra (`max`, via Codex), Muse
+  Wonder Full (`max`, via Muse Code), and Claude Mythos (`high`, via
+  Claude Code; falling back in order to Claude Fable at `high`, Claude
+  Opus at `xhigh` on Claude, or Claude Opus at `high` on Antigravity if
+  unavailable or at quota, or continuing with the other siblings without
+  substitution if none can run) operate as equal sibling co-leads by
+  default. They investigate independently before comparing their
+  conclusions, then stay in frequent contact through delivery, including
+  when review uncovers consequential or recurring problems.
 - **Reviewer (`review-loop`):** GPT Astra (`xhigh`). OpenAI models are
   strong at digging deep and finding issues, and GPT Astra at `xhigh`
   gives strong review depth and fast turnaround while staying practical

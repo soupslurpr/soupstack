@@ -1,0 +1,6 @@
+interface:
+  display_name: "Super Siblings"
+  short_description: "Equal sibling co-leads for analysis, design, and implementation"
+  default_prompt: "Use $super-siblings to co-lead this task. Form independent views first, then communicate closely through the conclusion or delivery. For changes, follow review-loop."
+policy:
+  allow_implicit_invocation: true
