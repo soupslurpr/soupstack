@@ -13,7 +13,7 @@ Before looking into the task, the main thread should bring in the other siblings
 
 If **Claude Mythos** is unavailable or at quota, fall back in order to **Claude Fable** at `high`, **Claude Opus** at `xhigh` on Claude, or **Claude Opus** at `high` on Antigravity. If any sibling still can't participate, tell the user who's missing and why, and continue without substituting another model.
 
-Never go above the listed efforts. If you know a sibling's quota is tight, you can lower its effort to stretch what's left, but don't guess.
+Never go above the listed efforts. If you know your quota is tight, you can lower your own effort to stretch what's left, but don't guess.
 
 On follow-ups, send the user's exact words to the same sibling threads first, even after a pause or restart. Only replace a thread you can't resume.
 

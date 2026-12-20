@@ -63,10 +63,10 @@ the latest available version.
   unavailable or at quota) operate as equal sibling co-leads by default.
   If any sibling still can't participate, the run reports who's missing
   and why and continues without substitution; listed efforts are
-  ceilings that can only be lowered when quota is known to be tight.
-  They investigate independently before comparing their conclusions,
-  then stay in frequent contact through delivery, including when review
-  uncovers consequential or recurring problems.
+  ceilings that siblings can lower for themselves when quota is known to
+  be tight. They investigate independently before comparing their
+  conclusions, then stay in frequent contact through delivery, including
+  when review uncovers consequential or recurring problems.
 - **Reviewer (`review-loop`):** GPT Astra (`xhigh`). OpenAI models are
   strong at digging deep and finding issues, and GPT Astra at `xhigh`
   gives strong review depth and fast turnaround while staying practical
