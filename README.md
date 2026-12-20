@@ -60,11 +60,13 @@ the latest available version.
   Wonder Full (`max`, via Muse Code), and Claude Mythos (`high`, via
   Claude Code; falling back in order to Claude Fable at `high`, Claude
   Opus at `xhigh` on Claude, or Claude Opus at `high` on Antigravity if
-  unavailable or at quota, or continuing with the other siblings without
-  substitution if none can run) operate as equal sibling co-leads by
-  default. They investigate independently before comparing their
-  conclusions, then stay in frequent contact through delivery, including
-  when review uncovers consequential or recurring problems.
+  unavailable or at quota) operate as equal sibling co-leads by default.
+  If any sibling still can't participate, the run reports who's missing
+  and why and continues without substitution; listed efforts are
+  ceilings that can only be lowered when quota is known to be tight.
+  They investigate independently before comparing their conclusions,
+  then stay in frequent contact through delivery, including when review
+  uncovers consequential or recurring problems.
 - **Reviewer (`review-loop`):** GPT Astra (`xhigh`). OpenAI models are
   strong at digging deep and finding issues, and GPT Astra at `xhigh`
   gives strong review depth and fast turnaround while staying practical

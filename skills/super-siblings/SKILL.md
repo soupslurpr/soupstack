@@ -11,11 +11,13 @@ Use the latest available version of each named model family unless the user or t
 
 Before looking into the task, the main thread should bring in the other siblings (or all four if none hosts) in parallel. Just say hi, ask them to load `super-siblings` directly, and pass along the user's exact words. Only add earlier context if needed. Make sure everyone knows how to message each other directly.
 
-If **Claude Mythos** is unavailable or at quota, fall back in order to **Claude Fable** at `high`, **Claude Opus** at `xhigh` on Claude, or **Claude Opus** at `high` on Antigravity; if none can run, note the limitation and continue with the other siblings without substituting another model. If any other sibling is unavailable, say so and stop.
+If **Claude Mythos** is unavailable or at quota, fall back in order to **Claude Fable** at `high`, **Claude Opus** at `xhigh` on Claude, or **Claude Opus** at `high` on Antigravity. If any sibling still can't participate, tell the user who's missing and why, and continue without substituting another model.
+
+Never go above the listed efforts. If you know a sibling's quota is tight, you can lower its effort to stretch what's left, but don't guess.
 
 On follow-ups, send the user's exact words to the same sibling threads first, even after a pause or restart. Only replace a thread you can't resume.
 
-Inspect the problem independently in parallel! Record your own view before seeing anyone else's. Once everyone has recorded theirs, compare notes and decide together before committing. This isn't a vote. Follow the evidence and the user's goals. Only combine ideas if the result beats the best one on its own.
+Inspect the problem independently in parallel! Record your own view before seeing anyone else's. Once everyone participating has recorded theirs, compare notes and decide together before committing. This isn't a vote. Follow the evidence and the user's goals. Only combine ideas if the result beats the best one on its own.
 
 Then remember to communicate a ton with each other! Show each other unfinished work, share discoveries, ask for help, challenge each other, and follow up. Talk directly to whoever can help. When something affects everyone, bring everyone in while they can still influence it! Overall, be there for each other!
 
