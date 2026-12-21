@@ -10,6 +10,9 @@ skill before installing it, expect to adapt it, and see
 
 ## Skills
 
+- [chefs-special-review](skills/chefs-special-review/SKILL.md): Extensive,
+  phased review of a user-specified target, including security triage and
+  reproducible issue bundles. Loads only when explicitly requested.
 - [grilling](skills/grilling/SKILL.md): Interview the user in rounds of
   rigorous questions to stress-test a plan, decision, or idea before
   committing to it. Invoked when the user asks to be grilled. Adapted from
@@ -20,9 +23,6 @@ skill before installing it, expect to adapt it, and see
   Implementers address findings against the user's goals and actual
   requirements. Further rounds depend on unresolved consequential
   objections or material risk from subsequent changes.
-- [super-review](skills/super-review/SKILL.md): Extensive, phased review
-  of a user-specified target, including security triage and reproducible
-  issue bundles. Loads only when explicitly requested.
 - [super-siblings](skills/super-siblings/SKILL.md): Always-on main-thread
   sibling co-lead skill (subagents load it only when invited as a
   sibling). The main thread coordinates only and brings in Gemini Neon,
@@ -31,8 +31,8 @@ skill before installing it, expect to adapt it, and see
   throughout the work.
 
 `super-siblings` and `review-loop` compose (implementation under
-`super-siblings` ends with an independent review). `super-review` is a
-separate, much heavier explicit path. `grilling` stands alone.
+`super-siblings` ends with an independent review). `chefs-special-review`
+is a separate, much heavier explicit path. `grilling` stands alone.
 
 ## My setup
 
@@ -47,9 +47,10 @@ laptop, both running x86-64 Arch Linux with GNOME on Wayland.
 T3's orchestrator delegates child tasks across providers, so a lead on one
 provider can work with models from another. My fork also supports
 specifying an access program (such as Daybreak Blue) when delegating,
-which upstream T3 Code did not have last I checked. `super-review` relies
-on that for its Daybreak Blue fallback; without it, `super-review` will be
-limited if a provider refusal stops a review.
+which upstream T3 Code did not have last I checked. `chefs-special-review`
+relies on that for its Daybreak Blue fallback; without it,
+`chefs-special-review` will be limited if a provider refusal stops a
+review.
 
 ### Models
 

@@ -1,4 +1,4 @@
-# Security assessment within the super review
+# Security assessment within the chef's special review
 
 Use this guidance for phases 2 and 3. The current user request remains the objective; security assessment does not erase the broader review or its requested checks. Give each fresh discovery delegate a bounded target, useful starting points, applicable permissions and limits, and a request for examined flows, methods, evidence, and gaps. Let it choose the questions and methods. A targeted validation brief may name a suspected issue only when the user asked or prior evidence supports it; give that evidence and provenance. Do not require a finding count.
 
