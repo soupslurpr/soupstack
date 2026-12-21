@@ -20,15 +20,16 @@ skill before installing it, expect to adapt it, and see
   [CREDITS](skills/grilling/CREDITS).
 - [review-loop](skills/review-loop/SKILL.md): Fresh independent review
   before completing changes or opening a PR, or when explicitly requested.
-  Implementers address findings against the user's goals and actual
-  requirements. Further rounds depend on unresolved consequential
-  objections or material risk from subsequent changes.
+  Reviewers check big-picture outcomes against what existed before, while
+  implementers address findings against the user's goals and watch for
+  slop-loops. Further rounds depend on unresolved consequential objections
+  or material risk from subsequent changes.
 - [super-siblings](skills/super-siblings/SKILL.md): Always-on main-thread
   sibling co-lead skill (subagents load it only when invited as a
   sibling). The main thread coordinates only and brings in Gemini Neon,
   GPT Astra, Muse Wonder Full, and Claude Mythos in separate threads to
-  form independent views first, decide together, and communicate closely
-  throughout the work.
+  form independent views first, decide together, give each piece one
+  owner, and independently verify the user outcome.
 
 `super-siblings` and `review-loop` compose (implementation under
 `super-siblings` ends with an independent review). `chefs-special-review`
@@ -68,9 +69,10 @@ the latest available version.
   continues without substitution; listed efforts are ceilings that
   siblings can lower for themselves when quota is known to be tight.
   Siblings return independent first takes to the main thread before
-  reading each other's replies directly, then stay in frequent contact
-  through delivery, including when review uncovers consequential or
-  recurring problems.
+  reading each other's replies directly, decide together, give each piece
+  one owner from start to finish while the others check how the work could
+  be wrong and measure the user outcome, and talk directly whenever it
+  helps.
 - **Reviewer (`review-loop`):** GPT Astra (`xhigh`). OpenAI models are
   strong at digging deep and finding issues, and GPT Astra at `xhigh`
   gives strong review depth and fast turnaround while staying practical
