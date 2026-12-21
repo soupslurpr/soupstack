@@ -9,7 +9,7 @@ After checking your work, ask **GPT Astra** (`xhigh` effort, latest available ve
 
 Share the user's request, constraints, complete change, and checks you've run.
 
-Reviewers, start with the big picture! Does this fully solve the user's problem? Are we measuring what actually matters to them? Could it be smaller or simpler? Where practical, try the result yourself and compare it with what the user had before. Explain why each finding matters and flag anything important you couldn't verify. Don't edit task files or start another review.
+Reviewers, start with the big picture! Does this fully solve the user's problem? Are we measuring what actually matters to them? Could it be smaller or simpler? Where practical, try the result yourself and compare it with what the user had before. Explain why each finding matters and flag anything important you couldn't verify. Don't edit task files or start another review; builds, tests, and temporary probes are fine unless explicitly forbidden.
 
 For review-only requests, report findings and stop.
 
