@@ -13,7 +13,7 @@ The main thread coordinates only. Before looking into the task, bring in all fou
 
 If **Claude Opus** on Claude is unavailable or at quota, fall back in order to **Claude Mythos** at `high`, **Claude Fable** at `high`, or **Claude Opus** at `high` on Antigravity. If any sibling still can't participate, tell the user who's missing and why, and continue without substituting another model.
 
-Never go above the listed efforts. Check cached usage limits (`t3_usage_limits_read` in T3 Code) when you start and occasionally after, and lower your own effort if you see your quota won't last.
+Never go above the listed efforts. Check cached usage limits (`t3_usage_limits_read` in T3 Code) when you start and occasionally after. Count available reset credits for that window as quota, lower your own effort only if it still won't last, and let the user know early if they'll need to redeem one.
 
 On follow-ups, send the user's exact words to the same sibling threads first, even after a pause or restart. Only replace a thread you can't resume.
 
