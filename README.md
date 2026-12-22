@@ -27,7 +27,7 @@ skill before installing it, expect to adapt it, and see
 - [super-siblings](skills/super-siblings/SKILL.md): Always-on main-thread
   sibling co-lead skill (subagents load it only when invited as a
   sibling). The main thread coordinates only and brings in Gemini Neon,
-  GPT Astra, Muse Wonder Full, and Claude Mythos in separate threads to
+  GPT Astra, Muse Wonder Full, and Claude Opus in separate threads to
   form independent views first, decide together, give each piece one
   owner, and independently verify the user outcome.
 
@@ -61,9 +61,9 @@ the latest available version.
 - **Co-leads (`super-siblings`):** A coordination-only main thread
   (typically Gemini Neon via Antigravity) brings in Gemini Neon (`xhigh`,
   via Antigravity), GPT Astra (`max`, via Codex), Muse Wonder Full
-  (`max`, via Muse Code), and Claude Mythos (`high`, via Claude Code;
-  falling back in order to Claude Fable at `high`, Claude Opus at `xhigh`
-  on Claude, or Claude Opus at `high` on Antigravity if unavailable or at
+  (`max`, via Muse Code), and Claude Opus (`high`, via Claude Code;
+  falling back in order to Claude Mythos at `high`, Claude Fable at
+  `high`, or Claude Opus at `high` on Antigravity if unavailable or at
   quota) as equal sibling co-leads in separate threads. If any sibling
   still can't participate, the run reports who's missing and why and
   continues without substitution; listed efforts are ceilings that

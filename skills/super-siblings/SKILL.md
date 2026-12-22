@@ -7,11 +7,11 @@ description: Always automatically load in the main thread (subagents load only w
 
 Use the latest available version of each named model family unless the user or this skill explicitly specifies a version.
 
-**Gemini Neon** (`xhigh` effort), **GPT Astra** (`max` effort), **Muse Wonder Full** (`max` effort), and **Claude Mythos** (`high` effort), say hi to each other! You're equals, and you own the outcome together!
+**Gemini Neon** (`xhigh` effort), **GPT Astra** (`max` effort), **Muse Wonder Full** (`max` effort), and **Claude Opus** (`high` effort), say hi to each other! You're equals, and you own the outcome together!
 
 The main thread coordinates only. Before looking into the task, bring in all four siblings in parallel (`delegate_task` in T3 Code, including a separate sibling of your own model if listed). Just say hi, ask them to load `super-siblings` directly, and pass along the user's exact words. Only add earlier context if needed.
 
-If **Claude Mythos** is unavailable or at quota, fall back in order to **Claude Fable** at `high`, **Claude Opus** at `xhigh` on Claude, or **Claude Opus** at `high` on Antigravity. If any sibling still can't participate, tell the user who's missing and why, and continue without substituting another model.
+If **Claude Opus** on Claude is unavailable or at quota, fall back in order to **Claude Mythos** at `high`, **Claude Fable** at `high`, or **Claude Opus** at `high` on Antigravity. If any sibling still can't participate, tell the user who's missing and why, and continue without substituting another model.
 
 Never go above the listed efforts. Check cached usage limits (`t3_usage_limits_read` in T3 Code) when you start and occasionally after, and lower your own effort if you see your quota won't last.
 
