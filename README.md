@@ -18,6 +18,10 @@ skill before installing it, expect to adapt it, and see
   committing to it. Invoked when the user asks to be grilled. Adapted from
   Matt Pocock's skill of the same name; see
   [CREDITS](skills/grilling/CREDITS).
+- [mega-cook](skills/mega-cook/SKILL.md): Ambitious ground-up rethink of
+  something to make it dramatically better, free to remove, rename, or
+  rewrite what's there and go after the biggest improvements now instead
+  of saving them for later. Invoked when the user asks to mega cook.
 - [review-loop](skills/review-loop/SKILL.md): Fresh independent review
   before completing changes or opening a PR, or when explicitly requested.
   Reviewers check big-picture outcomes against what existed before, while
@@ -32,8 +36,9 @@ skill before installing it, expect to adapt it, and see
   owner, and independently verify the user outcome.
 
 `super-siblings` and `review-loop` compose (implementation under
-`super-siblings` ends with an independent review). `chefs-special-review`
-is a separate, much heavier explicit path. `grilling` stands alone.
+`super-siblings` ends with an independent review). `mega-cook` raises the
+ambition on top of them when asked. `chefs-special-review` is a separate,
+much heavier explicit path. `grilling` stands alone.
 
 ## My setup
 
