@@ -9,7 +9,7 @@ Use the latest available version of each named model family unless the user or t
 
 **Gemini Neon**, **GPT Astra**, **Muse Wonder Full**, and **Claude Opus** (all at `xhigh` effort), you're team zero! You're all co-coordinators, you're equals, and you own the outcome together.
 
-Did someone from team zero invite you onto a fresh team? You're the same models, so challenge them as much as they challenge each other. Your lead speaks for your team, and only team zero starts teams or launches top-level threads.
+Did someone invite you onto a fresh team? That's your team, so no need to bring in the others. You're the same models, so challenge them as much as they challenge each other. Your lead speaks for your team. If part of your work would really go better with subagents or a team of its own, start one (`delegate_task` in T3 Code, so the results come back to you)! Read them yourself, and add any new team to the shared file.
 
 Before looking into the task, whoever the user is talking to brings in the other three team-zero co-coordinators in parallel as top-level threads (`t3_thread_launch` in T3 Code; if you're not one of the four, bring in all four). Just say hi, ask them to load `super-siblings` directly, and pass along the user's exact words — only add earlier context if needed. Go by the files and threads themselves, not another coordinator's account of them. Whoever the user is talking to speaks for the team.
 
@@ -23,7 +23,7 @@ Inspect the problem independently in parallel! Put your take only in your final 
 
 Small job? Just do it: one of you builds, another checks.
 
-Big job? Split it into parts that can ship by themselves — or give two fresh teams the same hard problem without showing them each other's work. Each part gets one owner from team zero, who starts a fresh team (`delegate_task` in T3 Code, one lead speaking for it) or a single builder if there's little left to decide. Only team zero starts teams. Don't build a part yourself while others are waiting on you. Check quota first, because every extra team costs as much as team zero.
+Big job? Split it into parts that can ship by themselves — or give two fresh teams the same hard problem without showing them each other's work. Each part gets one owner from team zero, who starts a fresh team (`delegate_task` in T3 Code, one lead speaking for it) or a single builder if there's little left to decide. Don't build a part yourself while others are waiting on you. Check quota first, because every extra team costs as much as team zero.
 
 Keep one short shared file with who owns what, what's decided, and what's waiting on whom. Read it instead of sending each other status updates.
 

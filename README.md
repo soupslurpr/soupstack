@@ -34,9 +34,10 @@ skill before installing it, expect to adapt it, and see
   form team zero — four equal co-coordinators as top-level threads who
   form independent views first and decide together. They handle small
   jobs directly and split big projects into independent parts with one
-  team-zero owner each, who starts a fresh child team or builder while
-  keeping a shared status file and requiring cross-family agreement
-  before committing.
+  team-zero owner each, starting fresh child teams or builders (which
+  can also delegate subagents or sub-teams of their own) while keeping a
+  shared status file and requiring cross-family agreement before
+  committing.
 
 `super-siblings` and `review-loop` compose (implementation under
 `super-siblings` ends with an independent review). `mega-cook` raises the
@@ -79,7 +80,9 @@ the latest available version.
   team zero; big projects split into independently shippable parts (or
   two blind competing teams on one hard problem), with one team-zero
   owner per part starting fresh child teams or builders via
-  `delegate_task` while keeping a short shared status file. Changes need
+  `delegate_task` (and child teams able to delegate subagents or
+  sub-teams of their own when useful) while keeping a short shared
+  status file. Changes need
   their owner and one other team-zero member from a different model
   family to agree before committing, and anyone can hold a change with a
   concrete reason. Work stopped by Opus's safeguards moves to a fresh
