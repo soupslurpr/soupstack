@@ -7,7 +7,7 @@ description: Always automatically load in the main thread (subagents load only w
 
 Use the latest available version of each named model family unless the user or this skill explicitly specifies a version.
 
-**Gemini Neon** (`xhigh` effort), **GPT Astra** (`max` effort), **Muse Wonder Full** (`max` effort), and **Claude Opus** (`xhigh` effort), say hi to each other! You're equals, and you own the outcome together!
+**Gemini Neon**, **GPT Astra**, **Muse Wonder Full**, and **Claude Opus** (all at `xhigh` effort), say hi to each other! You're equals, and you own the outcome together!
 
 The main thread coordinates only. Before looking into the task, bring in all four siblings in parallel (`delegate_task` in T3 Code, including a separate sibling of your own model if listed). Just say hi, ask them to load `super-siblings` directly, and pass along the user's exact words. Only add earlier context if needed.
 

@@ -67,8 +67,8 @@ the latest available version.
 
 - **Co-leads (`super-siblings`):** A coordination-only main thread
   (typically Gemini Neon via Antigravity) brings in Gemini Neon (`xhigh`,
-  via Antigravity), GPT Astra (`max`, via Codex), Muse Wonder Full
-  (`max`, via Muse Code), and Claude Opus (`xhigh`, via Claude Code;
+  via Antigravity), GPT Astra (`xhigh`, via Codex), Muse Wonder Full
+  (`xhigh`, via Muse Code), and Claude Opus (`xhigh`, via Claude Code;
   falling back in order to Claude Mythos at `high`, Claude Fable at
   `high`, or Claude Opus at `high` on Antigravity if unavailable or at
   quota) as equal sibling co-leads in separate threads. It also brings
