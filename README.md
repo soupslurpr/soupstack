@@ -32,12 +32,11 @@ skill before installing it, expect to adapt it, and see
   sibling co-lead skill (subagents load it only when invited as a
   sibling). Gemini Neon, GPT Astra, Muse Wonder Full, and Claude Opus
   form team zero — four equal co-coordinators as top-level threads who
-  form independent views first and decide together. They handle small
-  jobs directly and split big projects into independent parts with one
-  team-zero owner each, starting fresh child teams or builders (which
-  can also delegate subagents or sub-teams of their own) while keeping a
-  shared status file and requiring cross-family agreement before
-  committing.
+  form independent views first and decide together. They split big
+  projects into independent parts with one team-zero owner each,
+  starting fresh child teams (which can also delegate subagents or
+  sub-teams of their own) while keeping a shared status file and
+  requiring cross-family agreement before committing.
 
 `super-siblings` and `review-loop` compose (implementation under
 `super-siblings` ends with an independent review). `mega-cook` raises the
@@ -76,10 +75,9 @@ the latest available version.
   is talking to brings in the other three as top-level threads
   (`t3_thread_launch`) and speaks for the team. All members go by the
   files and threads themselves, inspect independently first, then compare
-  notes and decide together. Small jobs are built and checked directly by
-  team zero; big projects split into independently shippable parts (or
-  two blind competing teams on one hard problem), with one team-zero
-  owner per part starting fresh child teams or builders via
+  notes and decide together. Big projects split into independently
+  shippable parts (or two blind competing teams on one hard problem),
+  with one team-zero owner per part starting fresh child teams via
   `delegate_task` (and child teams able to delegate subagents or
   sub-teams of their own when useful) while keeping a short shared
   status file. Changes need
