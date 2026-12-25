@@ -33,7 +33,9 @@ skill before installing it, expect to adapt it, and see
   sibling). The main thread coordinates only and brings in Gemini Neon,
   GPT Astra, Muse Wonder Full, and Claude Opus in separate threads to
   form independent views first, decide together, give each piece one
-  owner, and independently verify the user outcome.
+  owner, and independently verify the user outcome. An equal
+  co-coordinator from a different model family checks the work against
+  the files and threads themselves.
 
 `super-siblings` and `review-loop` compose (implementation under
 `super-siblings` ends with an independent review). `mega-cook` raises the
@@ -66,13 +68,20 @@ the latest available version.
 - **Co-leads (`super-siblings`):** A coordination-only main thread
   (typically Gemini Neon via Antigravity) brings in Gemini Neon (`xhigh`,
   via Antigravity), GPT Astra (`max`, via Codex), Muse Wonder Full
-  (`max`, via Muse Code), and Claude Opus (`high`, via Claude Code;
+  (`max`, via Muse Code), and Claude Opus (`xhigh`, via Claude Code;
   falling back in order to Claude Mythos at `high`, Claude Fable at
   `high`, or Claude Opus at `high` on Antigravity if unavailable or at
-  quota) as equal sibling co-leads in separate threads. If any sibling
-  still can't participate, the run reports who's missing and why and
-  continues without substitution; listed efforts are ceilings that
-  siblings can lower for themselves when quota is known to be tight.
+  quota) as equal sibling co-leads in separate threads. It also brings
+  in an equal co-coordinator from a different model family as its own
+  top-level thread: Claude Opus (`xhigh`, same fallbacks), or Gemini
+  Neon (`xhigh`) when the main thread is Claude. The co-coordinator
+  works with the same siblings, goes by the files and threads
+  themselves, and nothing is committed until both coordinators agree.
+  A thread stopped by Opus's safeguards is switched to Claude Mythos at
+  `high` and continues. If any sibling or the co-coordinator still
+  can't participate, the run reports who's missing and why and
+  continues without substitution; siblings can lower their own effort
+  when quota is known to be tight.
   Siblings return independent first takes to the main thread before
   reading each other's replies directly, decide together, give each piece
   one owner from start to finish while the others check how the work could

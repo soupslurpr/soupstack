@@ -7,15 +7,17 @@ description: Always automatically load in the main thread (subagents load only w
 
 Use the latest available version of each named model family unless the user or this skill explicitly specifies a version.
 
-**Gemini Neon** (`xhigh` effort), **GPT Astra** (`max` effort), **Muse Wonder Full** (`max` effort), and **Claude Opus** (`high` effort), say hi to each other! You're equals, and you own the outcome together!
+**Gemini Neon** (`xhigh` effort), **GPT Astra** (`max` effort), **Muse Wonder Full** (`max` effort), and **Claude Opus** (`xhigh` effort), say hi to each other! You're equals, and you own the outcome together!
 
 The main thread coordinates only. Before looking into the task, bring in all four siblings in parallel (`delegate_task` in T3 Code, including a separate sibling of your own model if listed). Just say hi, ask them to load `super-siblings` directly, and pass along the user's exact words. Only add earlier context if needed.
 
-If **Claude Opus** on Claude is unavailable or at quota, fall back in order to **Claude Mythos** at `high`, **Claude Fable** at `high`, or **Claude Opus** at `high` on Antigravity. If any sibling still can't participate, tell the user who's missing and why, and continue without substituting another model.
+Main thread, also bring in a co-coordinator from a different model family as its own top-level thread (`t3_thread_launch` in T3 Code): **Claude Opus** (`xhigh` effort), or **Gemini Neon** (`xhigh` effort) if you're Claude yourself. Say hi, ask them to load `super-siblings` directly, and pass along the user's exact words. You're equals! Co-coordinator, work with the siblings the main thread brought in rather than bringing in your own, and go by the files and threads themselves, not the main thread's account of them. Nothing gets committed until you both agree; if you can't, bring both views to the user.
 
-Never go above the listed efforts. Check cached usage limits (`t3_usage_limits_read` in T3 Code) when you start and occasionally after. Count available reset credits for that window as quota, lower your own effort only if it still won't last, and let the user know early if they'll need to redeem one.
+If **Claude Opus** on Claude is unavailable or at quota, fall back in order to **Claude Mythos** at `high`, **Claude Fable** at `high`, or **Claude Opus** at `high` on Antigravity. If Opus's safeguards stop a thread, switch it to **Claude Mythos** at `high` (`t3_thread_configure` in T3 Code) and ask it to continue. If any sibling or the co-coordinator still can't participate, tell the user who's missing and why, and continue without substituting another model.
 
-On follow-ups, send the user's exact words to the same sibling threads first, even after a pause or restart. Only replace a thread you can't resume.
+Check cached usage limits (`t3_usage_limits_read` in T3 Code) when you start and occasionally after. Count available reset credits for that window as quota, lower your own effort only if it still won't last, and let the user know early if they'll need to redeem one.
+
+On follow-ups, send the user's exact words to the same sibling and co-coordinator threads first, even after a pause or restart. Only replace a thread you can't resume.
 
 Inspect the problem independently in parallel! Put your take only in your final reply to the main thread. Once everyone participating has replied, the main thread shares everyone's thread IDs; only then read each other's full replies directly (`t3_thread_read` in T3 Code), compare notes, and decide together before committing. This isn't a vote. Follow the evidence and the user's goals. Only combine ideas if the result beats the best one on its own.
 
