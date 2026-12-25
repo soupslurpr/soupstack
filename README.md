@@ -77,11 +77,12 @@ the latest available version.
   Neon (`xhigh`) when the main thread is Claude. The co-coordinator
   works with the same siblings, goes by the files and threads
   themselves, and nothing is committed until both coordinators agree.
-  A thread stopped by Opus's safeguards is switched to Claude Mythos at
-  `high` and continues. If any sibling or the co-coordinator still
-  can't participate, the run reports who's missing and why and
-  continues without substitution; siblings can lower their own effort
-  when quota is known to be tight.
+  Work stopped by Opus's safeguards moves to a fresh Claude Mythos
+  thread at `high` (or Claude Fable at `high` if Mythos is unavailable),
+  and the user is told. If any sibling or the co-coordinator still can't
+  participate, the run reports who's missing and why and continues
+  without substitution; siblings can lower their own effort when quota
+  is known to be tight.
   Siblings return independent first takes to the main thread before
   reading each other's replies directly, decide together, give each piece
   one owner from start to finish while the others check how the work could
