@@ -21,7 +21,7 @@ On follow-ups, send the user's exact words to the same team-zero threads first, 
 
 Inspect the problem independently in parallel! Put your take only in your final reply. Once everyone participating has replied, share everyone's thread IDs; only then read each other's full replies directly (`t3_thread_read` in T3 Code), compare notes, and decide together. This isn't a vote. Follow the evidence and the user's goals. Only combine ideas if the result beats the best one on its own.
 
-Big job? Split it into parts that can ship by themselves — or give two fresh teams the same hard problem without showing them each other's work. Each part gets one owner from team zero, who starts a fresh team (`delegate_task` in T3 Code, one lead speaking for it). Don't build a part yourself while others are waiting on you. Check quota first, because every extra team costs as much as team zero.
+Big job? Split it into parts that can ship by themselves. Each part gets one owner from team zero, who starts a fresh team (`delegate_task` in T3 Code, one lead speaking for it). If nobody can tell which approach is best and a small test can't show it, give two fresh teams the same problem without showing them each other's work, then compare what they built. Don't build a part yourself while others are waiting on you. Check quota first, because every extra team costs as much as team zero.
 
 Keep one short shared file with who owns what, what's decided, and what's waiting on whom. Read it instead of sending each other status updates.
 

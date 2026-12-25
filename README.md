@@ -76,14 +76,14 @@ the latest available version.
   (`t3_thread_launch`) and speaks for the team. All members go by the
   files and threads themselves, inspect independently first, then compare
   notes and decide together. Big projects split into independently
-  shippable parts (or two blind competing teams on one hard problem),
-  with one team-zero owner per part starting fresh child teams via
+  shippable parts (or two blind competing teams when nobody can tell
+  which approach is best and a small test can't show it), with one
+  team-zero owner per part starting fresh child teams via
   `delegate_task` (and child teams able to delegate subagents or
   sub-teams of their own when useful) while keeping a short shared
-  status file. Changes need
-  their owner and one other team-zero member from a different model
-  family to agree before committing, and anyone can hold a change with a
-  concrete reason. Work stopped by Opus's safeguards moves to a fresh
+  status file. Changes need their owner and one other team-zero member
+  from a different model family to agree before committing, and anyone
+  can hold a change with a concrete reason. Work stopped by Opus's safeguards moves to a fresh
   Claude Mythos thread at `high` (or Claude Fable at `high` if Mythos is
   unavailable), and the user is told. If any member still can't
   participate, the run reports who's missing and why and continues
