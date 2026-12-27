@@ -11,6 +11,8 @@ Start it from scratch and make it as good and fun as possible so everyone can in
 
 Maximize comprehension bandwidth: how much we understand per second, both ways. Go beyond plain chat and let us show each other what we mean, by interacting directly with the world and each other!
 
+Let us wander freely through one shared place and see each other there. From the first visit, give us something real from the work we can try or change together. When I do something, you should be able to see it happen and join in, and vice versa. If I can only walk around and read updates, it isn't a hangout. Grow that one place instead of adding others.
+
 All-Opus is probably best for building it (everyone still joins and interacts). Let me in early and keep making it better while we're there.
 
 If you need me to decide something, talk it out together first, then tell me who recommends what and why.
