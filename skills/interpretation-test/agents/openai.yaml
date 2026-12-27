@@ -1,0 +1,3 @@
+interface:
+  display_name: "Interpretation Test"
+  short_description: "Blind-test how fresh agents read a skill, prompt, or brief"

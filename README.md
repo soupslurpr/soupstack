@@ -22,6 +22,11 @@ skill before installing it, expect to adapt it, and see
   3D interactive world where the user and agents can hang out, try things
   together, show work, type custom responses/notes, and work through
   decisions together. Invoked only when the user asks for one.
+- [interpretation-test](skills/interpretation-test/SKILL.md): Blind-test
+  how fresh agents understand a skill, prompt, or brief (recording what
+  must come through and what should stay open first, comparing old vs.
+  new when editing, and showing quoted results before committing). Used
+  when requested or before changing what a skill asks agents to do.
 - [mega-cook](skills/mega-cook/SKILL.md): Ambitious ground-up rethink of
   something to make it dramatically better, free to remove, rename, or
   rewrite what's there and go after the biggest improvements now instead
@@ -47,7 +52,8 @@ skill before installing it, expect to adapt it, and see
 ambition on top of them when asked. `hangout` adds a live 3D space
 on top when asked (all-Opus for building, with everyone joining).
 `chefs-special-review` is a separate, much heavier explicit path.
-`grilling` stands alone.
+`interpretation-test` checks skill, prompt, or brief wording before
+committing changes. `grilling` stands alone.
 
 ## My setup
 
