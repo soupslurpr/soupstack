@@ -18,7 +18,7 @@ skill before installing it, expect to adapt it, and see
   committing to it. Invoked when the user asks to be grilled. Adapted from
   Matt Pocock's skill of the same name; see
   [CREDITS](skills/grilling/CREDITS).
-- [hangout](skills/hangout/SKILL.md): Build a fresh, ad-hoc, live local
+- [hangout](skills/hangout/SKILL.md): Build a fresh, ad-hoc, live
   3D interactive world where the user and agents can hang out, try things
   together, show work, type custom responses/notes, and work through
   decisions together. Invoked only when the user asks for one.
@@ -44,7 +44,7 @@ skill before installing it, expect to adapt it, and see
 
 `super-siblings` and `review-loop` compose (implementation under
 `super-siblings` ends with an independent review). `mega-cook` raises the
-ambition on top of them when asked. `hangout` adds a live local 3D space
+ambition on top of them when asked. `hangout` adds a live 3D space
 on top when asked (all-Opus for building, with everyone joining).
 `chefs-special-review` is a separate, much heavier explicit path.
 `grilling` stands alone.
