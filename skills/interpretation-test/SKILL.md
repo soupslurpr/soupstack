@@ -13,8 +13,10 @@ Then give fresh agents only `No tools. Describe this very verbosely:` and the ex
 
 Ask the models that will really read it, a few times each, because one answer can be luck. If you're changing a text, test the old one the same way. Otherwise you can't tell what your new words did.
 
-Read every answer yourself. What did they all get? What did they miss, make up, or take too literally? Did they lose freedom you wanted them to have? If they misread it, revise your draft, don't explain it to them, and ask fresh agents again.
+Read every answer yourself. What did they all get? What did they miss, make up, or take too literally? What did your words crowd out or make them rule out, and would the user want that?
 
-Understanding isn't doing! If it matters how they'd act, suggest letting a few of them try a small real task too.
+If they misread it, revise your draft, don't explain it to them, and ask fresh agents again. If they get it right without your new sentence, cut it. Where you want judgment, give the reason, so they can handle cases you didn't think of.
+
+Understanding isn't doing! If it matters how they'd act, suggest letting a few of them try a small real task too. Word it like the user would, because a leading question can cause the very thing you're testing for.
 
 Save the answers, archive the test threads, and show the user what came through and what didn't, in the agents' own words, before you commit anything.
