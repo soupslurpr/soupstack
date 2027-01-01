@@ -99,12 +99,16 @@ the latest available version.
   [Priors](https://mypriors.com), without sending it anything about the
   user, their project, or the task. Changes need their owner and one
   other team-zero member from a different model family to agree before
-  committing, and anyone can hold a change with a concrete reason. Work
-  stopped by Opus's safeguards moves to a fresh Claude Mythos thread at
-  `high` (or Claude Fable at `high` if Mythos is unavailable), and the
-  user is told. If any member still can't participate, the run reports
-  who's missing and why and continues without substitution; members can
-  lower their own effort when quota is known to be tight.
+  committing, and anyone can hold a change with a concrete reason. If
+  Opus's safeguards stop a thread, the user is told and the team either
+  starts a fresh Claude Mythos thread at `high` (or Claude Fable at
+  `high` if Mythos is unavailable) or hands that part to another
+  team-zero sibling when another sibling is a better fit on the indices
+  and quota headroom and cross-family review is already covered. If any
+  member still can't participate, the run reports who's missing and why
+  and continues without substitution; members judge provider headroom by
+  remaining quota relative to time left until reset and lower their own
+  effort only if quota still won't last.
 - **Reviewer (`review-loop`):** GPT Astra (`xhigh`). OpenAI models are
   strong at digging deep and finding issues, and GPT Astra at `xhigh`
   gives strong review depth and fast turnaround while staying practical
